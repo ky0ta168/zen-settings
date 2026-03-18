@@ -1,0 +1,16 @@
+/*
+ * Zen Browserの外観をカスタマイズする方法
+ * https://docs.zen-browser.app/guides/live-editing
+ */
+
+/* 検索バーを上に表示する */
+.browserContainer > findbar {
+  /* 表示順序を指定 */
+  order: -1 !important;
+  /* 上側の境界線を消す */
+  border-top: none !important;
+  /* 下側に境界線を追加 */
+  border-bottom: 1px solid ThreeDShadow !important;
+  /* 下側の境界線に元のカラーを設定 */
+  border-bottom-color: var(--chrome-content-separator-color) !important;
+}
